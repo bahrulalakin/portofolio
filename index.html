@@ -3,78 +3,147 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portofolio | Ull</title>
+    <title>Portofolio</title>
     <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
 
+    <div class="bg-animation">
+        <div class="glow glow-1"></div>
+        <div class="glow glow-2"></div>
+    </div>
+
     <header>
         <nav class="navbar">
-            <div class="logo">Ull.</div>
+            <div class="logo">Bahrul alakin</div>
+            <div class="menu-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
             <ul class="nav-links">
                 <li><a href="#beranda">Beranda</a></li>
-                <li><a href="#tentang">Tentang</a></li>
+                <li><a href="#keahlian">Keahlian</a></li>
                 <li><a href="#pengalaman">Pengalaman</a></li>
-                <li><a href="#kontak">Kontak</a></li>
+                <li><a href="#proyek">Proyek</a></li>
             </ul>
+            <a href="#kontak" class="btn-primary">Hubungi Saya</a>
         </nav>
     </header>
 
     <section id="beranda" class="hero">
-        <div class="hero-content">
-            <h1>Halo, Saya <span class="highlight">Ull</span></h1>
-            <h2>Mahasiswa Teknik Informatika | Pengembang & UI Designer</h2>
-            <p>Berfokus pada pengembangan perangkat lunak menggunakan Java & Python, kecerdasan buatan, serta menciptakan desain antarmuka web yang minimalis dan fungsional.</p>
-            <a href="#kontak" class="btn">Mari Berdiskusi</a>
+        <div class="hero-container">
+            <p class="greeting">Halo Semuanya</p>
+            <h1 class="hero-title">Saya <span class="gradient-text">Bahrul.</span></h1>
+            <h2 class="hero-subtitle">Membangun Solusi Melalui Kode.</h2>
+            <p class="hero-desc">
+                Mahasiswa Informatika semester 4 di UNSIKA. Saya memadukan logika dan kreativitas untuk mengeksplorasi <em>Machine Learning</em>, pengembangan web, dan jaringan cerdas.
+            </p>
+            <div class="hero-buttons">
+                <a href="#proyek" class="btn-primary">Lihat Portofolio</a>
+                <a href="https://github.com/dashboard" target="_blank" class="btn-secondary">GitHub Profile</a>
+            </div>
         </div>
     </section>
 
-    <section id="tentang" class="about">
+    <section id="keahlian" class="skills">
         <div class="container">
-            <h2 class="section-title">Tentang Saya</h2>
-            <p>Saya adalah mahasiswa semester 4 program studi Teknik Informatika di Fakultas Ilmu Komputer, Universitas Singaperbangsa Karawang (UNSIKA). Saya memiliki ketertarikan mendalam pada <em>Machine Learning</em>, implementasi <em>Fuzzy Logic</em>, jaringan komputer, serta seni visual seperti fotografi sinematik.</p>
+            <h2 class="section-title"><span class="code-tag"></span>Skills</h2>
+            <div class="skill-grid">
+                <div class="skill-badge">Java (OOP)</div>
+                <div class="skill-badge">Python</div>
+                <div class="skill-badge">Web Development</div>
+                <div class="skill-badge">Machine Learning</div>
+                <div class="skill-badge">Internet of think</div>
+                <div class="skill-badge">Network Security</div>
+            </div>
         </div>
     </section>
 
-    <section id="pengalaman" class="experience">
+    <section id="pengalaman" class="timeline-section">
         <div class="container">
-            <h2 class="section-title">Pengalaman & Proyek</h2>
+            <h2 class="section-title"><span class="code-tag"></span> Pengalaman </h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Ketua Pelaksana SEMANTIK 2025</h3>
+                        <p class="date">2025</p>
+                        <p>Memimpin manajemen dan eksekusi kompetisi IT berskala prodi, mengelola tim untuk mencapai target program kerja.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Alumni Staf Divisi Edukasi Himtika</h3>
+                        <p class="date">2025</p>
+                        <p>Mengelola program edukasi dan pengembangan kemampuan teknis bagi mahasiswa Informatika.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Koordinator Peralatan Diesnatalies HIMTIKA</h3>
+                        <p class="date">2025</p>
+                        <p>memimpin dan mengatur peralatan untuk kegiatan diesnatalis HIMTIKA</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Koordinator Konsumsi Himtika Out Study (HOS)</h3>
+                        <p class="date">2025</p>
+                        <p>Mengelola manajemen logistik pangan untuk seluruh peserta dan panitia</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="proyek" class="projects">
+        <div class="container">
+            <h2 class="section-title"><span class="code-tag"></span> Repositori Proyek</h2>
             <div class="grid">
-                <div class="card">
-                    <h3>Ketua Pelaksana SEMANTIK 2025</h3>
-                    <p class="date">2025</p>
-                    <p>Memimpin dan mengkoordinasikan seluruh rangkaian acara kompetisi IT bergengsi di tingkat program studi Informatika.</p>
+                <div class="card glass-card">
+                    <div class="card-header">
+                        <span class="folder-icon"></span>
+                        <span class="tech-stack-mini">Networking</span>
+                    </div>
+                    <h3>Analisis Keamanan Jaringan</h3>
+                    <p>Menganalisis celah keamanan pada jaringan lokal menggunakan teknik pemindaian port (Port Scanning) sebagai implementasi keamanan siber.</p>
                 </div>
-                <div class="card">
-                    <h3>Staf Divisi Pendidikan Himtika</h3>
-                    <p class="date">Sekarang</p>
-                    <p>Aktif dalam Himpunan Mahasiswa Teknik Informatika untuk membantu pengembangan akademik dan skill mahasiswa di lingkungan kampus.</p>
+                <div class="card glass-card">
+                    <div class="card-header">
+                        <span class="folder-icon"></span>
+                        <span class="tech-stack-mini">Web Dev</span>
+                    </div>
+                    <h3>Madinah Jaya Snack</h3>
+                    <p>Pengembangan website katalog produk untuk bisnis UMKM "Madinah Jaya Snack", menampilkan produk seperti kuping gajah dan gabus keju.</p>
                 </div>
-                <div class="card">
-                    <h3>Analisis Data & Pemrograman</h3>
-                    <p class="date">Proyek Akademik</p>
-                    <p>Melakukan riset dan pengumpulan data primer (seperti analisis pengeluaran belanja online pelajar) menggunakan Python (Pandas, NumPy) dan membangun aplikasi berbasis Java (OOP, Swing).</p>
+                <div class="card glass-card">
+                    <div class="card-header">
+                        <span class="folder-icon"></span>
+                        <span class="tech-stack-mini">AI / Data</span>
+                    </div>
+                    <h3>Sistem Cerdas & Logika Fuzzy</h3>
+                    <p>Eksplorasi algoritma *Decision Trees* dan sistem logika *Fuzzy* untuk pengambilan keputusan otomatis berbasis data.</p>
                 </div>
             </div>
         </div>
     </section>
 
     <section id="kontak" class="contact">
-        <div class="container">
-            <h2 class="section-title">Hubungi Saya</h2>
-            <p>Tertarik untuk berkolaborasi dalam proyek coding, desain UI, atau sekadar berdiskusi tentang AI dan teknologi?</p>
-            <div class="social-links">
-                <a href="#" class="btn-outline">Email</a>
-                <a href="#" class="btn-outline">LinkedIn</a>
-                <a href="#" class="btn-outline">GitHub</a>
-            </div>
+        <div class="container glass-card contact-box">
+            <h2>Siap Berkolaborasi?</h2>
+            <p>Kode yang baik dimulai dari diskusi yang hebat. Mari terhubung untuk membicarakan proyek teknologi, AI, atau desain berikutnya.</p>
+            <a href="mailto:emailmu@example.com" class="btn-primary">Kirim Pesan</a>
         </div>
     </section>
 
     <footer>
-        <p>&copy; 2026 Ull. Didesain dengan gaya minimalis.</p>
+        <p>Dirakit dengan &lt;3 oleh Ull &copy; 2026. <br><span class="status">System.exit(0);</span></p>
     </footer>
-
+    <script src="script.js"></script>
 </body>
 </html>
